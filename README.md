@@ -45,6 +45,9 @@ source venv/bin/activate
 pip install --upgrade pip setuptools wheel cython
 pip install -r requirements.txt
 ```
+4. Rode a aplicação
+
+```ddtrace-run python cafeteria.py```
 
 ---
 
