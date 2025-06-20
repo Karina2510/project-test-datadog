@@ -19,12 +19,11 @@ Este projeto é uma aplicação simples em Flask que simula uma cafeteria. O obj
 
 ## 🧱 Estrutura do Projeto
 
-.
-├── cafeteria.py # Código principal da aplicação
-├── sucesso.sh # Script para simular requisições válidas
-├── erro.sh # Script para simular requisições inválidas
-├── requirements.txt # Dependências Python
-└── README.md # Este documento
+- cafeteria.py # Código principal da aplicação
+- sucesso.sh # Script para simular requisições válidas
+- erro.sh # Script para simular requisições inválidas
+- requirements.txt # Dependências Python
+- README.md # Este documento
 
 ---
 
@@ -46,12 +45,12 @@ pip install -r requirements.txt
 
 Defina as seguintes variáveis antes de executar a aplicação:
 
-export DD_SERVICE=cafeteria
-export DD_ENV=(seu ambiente)
-export DD_VERSION=1.0.0
-export DD_AGENT_HOST=127.0.0.1
-export DD_TRACE_AGENT_PORT=8126
-export DD_TRACE_ENABLED=true
+- export DD_SERVICE=cafeteria
+- export DD_ENV=(seu ambiente)
+- export DD_VERSION=1.0.0
+- export DD_AGENT_HOST=127.0.0.1
+- export DD_TRACE_AGENT_PORT=8126
+- export DD_TRACE_ENABLED=true
 
 Essas variáveis ajudam o Datadog a classificar os traces corretamente.
 
@@ -101,15 +100,13 @@ Vá em APM > Services > cafeteria
 
 Filtre por:
 
-env:(seu ambiente)
-
-Status: Error
+- env:(seu ambiente)
+- Status: Error
 
 Navegue entre os endpoints e identifique:
 
-Traces válidos (200)
-
-Traces com erro (400, 404)
+- Traces válidos (200)
+- Traces com erro (400, 404)
 
 Veja também o Service Map com a aplicação aparecendo como nó
 
