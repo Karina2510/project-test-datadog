@@ -32,12 +32,19 @@ Este projeto é uma aplicação simples em Flask que simula uma cafeteria. O obj
 1. Clone o repositório: https://gitlab.com/applications5751405/datadog/cafeteria.git
 
 2. Crie o ambiente virtual: 
+
+```
 python3 -m venv venv
 source venv/bin/activate 
+```
+
 
 3. Instale as dependências:
+
+```
 pip install --upgrade pip setuptools wheel cython
 pip install -r requirements.txt
+```
 
 ---
 
@@ -61,21 +68,27 @@ Execute com ddtrace-run para ativar o APM:
 
 Fazer pedido válido:
 
+```
 curl -X POST http://localhost:5050/pedido \
   -H "Content-Type: application/json" \
   -d '{"nome": "Bruno", "cafe": "latte"}'
+```
+
 
 
 Fazer pedido inválido:
 
+```
 curl -X POST http://localhost:5050/pedido \
   -H "Content-Type: application/json" \
   -d '{"nome": "Bruno", "cafe": "mocha"}'
+```
+
 
 
 Consultar status do pedido:
 
-curl http://localhost:5050/status/1234
+`curl http://localhost:5050/status/1234`
 
 ---
 
@@ -84,13 +97,13 @@ curl http://localhost:5050/status/1234
 Use os scripts abaixo para gerar tráfego contínuo:
 
 ✅ sucesso.sh
-./sucesso.sh &
+`./sucesso.sh`
 
 
 ❌ erro.sh
-./erro.sh &
+`./erro.sh`
 
-Use jobs -l ou ps aux | grep .sh para monitorar ou encerrar os processos.
+Use `jobs -l` ou ` ps aux | grep .sh` para monitorar ou encerrar os processos.
 
 ---
 
